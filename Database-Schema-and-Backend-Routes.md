@@ -3,3 +3,5 @@
 
 
 ## Backend Routes
+User Profiles
+`GET /api/users/`
