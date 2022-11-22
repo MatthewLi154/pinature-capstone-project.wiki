@@ -22,13 +22,14 @@ Pinst is an inspiration website for users to share pictures/posts, see other use
 * Users can add to pin boards that they've created
 * Users can save pins which adds pins to their 'saved' board
 
-5. Followers
+## 5. Followers
 * Users can follow and unfollow other users
 
-6. Comments
+## 6. Comments
 * Users can comment on any pin
 * Users can view all comments created by them and other users on any pins
 * Users can edit and delete comments on pins that they've created
 
 # Bonus Features
-# 7. AWS Implementation 
+## 7. AWS Implementation 
+* When creating a pin, logged in users can upload image files of approved file extensions
