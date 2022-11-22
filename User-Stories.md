@@ -1,5 +1,4 @@
 ## Users
-
 ***
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up via a sign-up form.
@@ -17,7 +16,6 @@
 
 
 ## Pins
-
 ***
 ### Create Pins
 * As a logged in user, I want to be able to post a new pin.
@@ -35,7 +33,6 @@
 * As a logged in user, I want to be able to delete my pin by clicking a delete button
 
 ## Pin Boards
-
 ***
 ### Create Pin Boards
 * As a logged in user, I want to be able to make a pin board that is a collection of saved/created pins
