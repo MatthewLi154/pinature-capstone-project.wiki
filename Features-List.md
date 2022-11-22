@@ -19,20 +19,20 @@ Pinst is an inspiration website for users to share pictures/posts, see other use
 * Users can add to pin boards that they've created
 * Users can save pins which adds pins to their 'saved' board
 
+## 4. Profiles
+* Users can view, update, and delete their own profile information
+* Users can view other people's profiles and available information
 
-## 4. Comments
+
+## 5. Comments
 * Users can comment on any pin
 * Users can view all comments created by them and other users on any pins
 * Users can edit and delete comments on pins that they've created
 
 
-## 5. Followers
+## 6. Followers
 * Users can follow and unfollow other users
 
-
-## 6. Profiles
-* Users can view, update, and delete their own profile information
-* Users can view other people's profiles and available information
 
 
 # Bonus Features
