@@ -9,3 +9,6 @@ Pin container
 
 Pin Board Page
 ![image](https://user-images.githubusercontent.com/106133697/203201643-6da1010e-fc26-43b0-a4d8-fd2e3ed70c0d.png)
+
+Edit/Delete Pin Board Page
+![editboard](https://i.imgur.com/5FnnqH6.png)
