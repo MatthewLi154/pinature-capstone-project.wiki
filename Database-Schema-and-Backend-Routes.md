@@ -3,7 +3,7 @@
 
 
 ## Backend Routes
-## User Profiles
+### User Profiles
 
 `GET /api/users/`
 * Returns the information for all users
