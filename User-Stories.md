@@ -14,6 +14,19 @@
     * I would like to log in using my email and password in a clear laid out form
     * I would like to see validations to see if I've put in incorrect credentials
 
+## Profiles
+***
+### Create Profile
+* Upon signing up, I would like to have a default profile that I can update if I wish
+### View Profile
+* As a logged in user, I want to view my profile by clicking on my account button
+  * When I'm on my profile page, I want to see my personal information and the pins I've created/saved
+* I want to be able to view other user's profiles by clicking on their profile
+  * When I'm on another user's profile, I want to be able to see their created/saved pins and boards
+### Edit Profile
+* As a logged in user, I want to be able to update my profiles image, biography, pronouns
+### Delete Profile
+* As a logged in user, I want to be able to delete my profile and all of the corresponding pins and pin boards so it becomes inaccessible to everyone
 
 ## Pins
 ***
