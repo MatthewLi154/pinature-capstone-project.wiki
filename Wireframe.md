@@ -7,6 +7,9 @@ Logged in User Profile Page
 Pin container
 ![image](https://user-images.githubusercontent.com/106133697/203201494-23249275-b794-4376-8fdd-4975eb755b5a.png)
 
+Create pin
+![createpin](https://i.imgur.com/3wet1bC.png)
+
 Pin Board Page
 ![image](https://user-images.githubusercontent.com/106133697/203201643-6da1010e-fc26-43b0-a4d8-fd2e3ed70c0d.png)
 
