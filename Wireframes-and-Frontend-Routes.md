@@ -15,3 +15,8 @@ Pin Board Page
 
 Edit/Delete Pin Board Page
 ![editboard](https://i.imgur.com/5FnnqH6.png)
+
+# Frontend Routes
+
+`/pins`
+* All Pins
