@@ -48,16 +48,19 @@
 ### Deleting Pins
 * As a logged in user, I want to be able to delete my pin by clicking a delete button
 
-## Pin Boards
+## Boards
 
 
-### Create Pin Boards
+### Create Boards
 * As a logged in user, I want to be able to make a pin board that is a collection of saved/created pins
 
-### Viewing Pin Boards
+### Viewing Boards
 * As a logged in user, I want to be able to view other users or my personal pin board
   * When I'm on the /board or /user/board:
     ** I can view my or other user's pin boards that they saved or created
+
+### Editing Boards
+* As a logged in user, I want to be able to edit my board name and description that I've made
 
 ### Deleting Pin Boards
 * As a logged in user, I want to be able to delete any board I've created by clicking a delete button
