@@ -1,6 +1,5 @@
 ## Users
 
-***
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up via a sign-up form.
@@ -17,7 +16,8 @@
     * I would like to see validations to see if I've put in incorrect credentials
 
 ## Profiles
-***
+
+
 ### Create Profile
 * Upon signing up, I would like to have a default profile that I can update if I wish
 ### View Profile
@@ -31,7 +31,8 @@
 * As a logged in user, I want to be able to delete my profile and all of the corresponding pins and pin boards so it becomes inaccessible to everyone
 
 ## Pins
-***
+
+
 ### Create Pins
 * As a logged in user, I want to be able to post a new pin.
   * When I'm on the /pin/new page:
@@ -48,7 +49,8 @@
 * As a logged in user, I want to be able to delete my pin by clicking a delete button
 
 ## Pin Boards
-***
+
+
 ### Create Pin Boards
 * As a logged in user, I want to be able to make a pin board that is a collection of saved/created pins
 
