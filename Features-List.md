@@ -1,23 +1,24 @@
 # Pinterest Clone Feature List
-Pinst is an inspiration website for users to share pictures/posts, see other user posts, and interact by building inspiration boards and communities
+Pinature is an inspiration website for users to share pictures/posts, see other user posts, and interact by building inspiration boards and communities
 
 ## 1. Users
 * Users can sign up, login, and log out.
-* Logged in users can access their profiles and view pins/other user profiles
+* Logged in users can access their profiles and view pins by them and other users
 * Logged out users can still view the splash page, but are unable to access any features
 
 
 ## 2. Pins
 * Users can view and create pins with pictures
 * Users can edit and delete their own pins
-* All users can view other user's pins
+* All users can view other user's pins if made public
 
 
-## 3. Pin Boards
-* Users can view and create pin boards (collection of pins) on any user profile created by that user
-* Users can edit and delete their own pin board that they've created
-* Users can add to pin boards that they've created
+## 3. Boards
+* Users can view and create boards (collection of pins) on any user profile created by that user
+* Users can edit and delete their own board that they've created
+* Users can add to boards that they've created
 * Users can save pins which adds pins to their 'saved' board
+* Users can select and delete pins from their boards
 
 ## 4. Profiles
 * Users can view, update, and delete their own profile information
