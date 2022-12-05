@@ -20,3 +20,18 @@ Edit/Delete Pin Board Page
 
 `/pins`
 * All Pins
+
+`/pins/:pinId`
+* Single Pin corresponding to pin Id
+
+`/profile/:profileId/boards`
+* All boards belonging to the profile Id
+
+`/profile/:profileId/boards/:boardId`
+* Single board corresponding to board Id
+
+`/pins/pin-builder`
+* Create a pin page
+
+`/pins/:pinId/edit
+* Edit pin page
