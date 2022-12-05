@@ -33,5 +33,5 @@ Edit/Delete Pin Board Page
 `/pins/pin-builder`
 * Create a pin page
 
-`/pins/:pinId/edit
+`/pins/:pinId/edit`
 * Edit pin page
